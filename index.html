@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <link rel="stylesheet" type="text/css" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" />
+
+</head>
+<body>
+    <!-- <span class="material-symbols-outlined">home</span> -->
+    <!-- <h1> Font-Family Tutorial</h1> -->
+    <!-- <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=home" /> -->
+    <!-- <span class="material-symbols-outlined"></span> -->
+    <main>
+        <section class="left">
+        <div class="profile">
+            <img src="data:image/jpeg;base64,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">
+            <p>Harsh Vardhan</p>
+        </div>
+        <div class="nav">
+            <i class="fa-solid fa-list"></i>
+            <a href="#board">Dashboard</a>
+        </div>
+        <div class="nav">
+            <i class="fa-regular fa-envelope"></i>
+            <a href="#board">Data</a>
+        </div>
+        <div class="nav">
+            <i class="fa-solid fa-circle-user"></i>
+            <a href="#board">User</a>
+
+        </div>
+        <div class="nav">
+            <i class="fa-solid fa-calendar-days"></i>
+            <a class="#board">Schedule</a>
+        </div>
+        <div class="nav">
+            <i class="fa-solid fa-gear"></i>
+            <a class="#board">Contact</a>
+        </div>
+     </section>
+
+        <section class="right">
+        <header>
+            <h1>DashBoard</h1>
+            <input placeholder="search.."/>
+        </header>
+        <article id="board">
+        <div>
+            <h3>Activities</h3>
+            <p>May-June 2023</p> </div>
+    
+        <div>
+            <img src="BarGraph.png" alt="Graph"/>
+        </div>
+        </article>
+        
+        <article id="data">
+            <h2>DashBoard Data</h2>
+            <div class="card-con"> 
+                <div class="card1 card">
+                    <i class="fa-solid fa-dollar-sign"></i>
+                    <p class="cardHead">Total Revenue</p>
+                    <p class="cardData">$456,43,22</p>
+                </div>
+                <div class="card2 card">
+                    <i class="fa-solid fa-tag"></i>
+                    <p class="cardHead">Total transaction</p>
+                    <p class="cardData">1450</p>
+                </div>
+                <div class="card3 card">
+                    <i class="fa-solid fa-thumbs-up"></i>
+                    <p class="cardHead">Total Likes</p>
+                    <p class="cardData">1234</p>
+                </div>
+                <div class=" card4 card">
+                    <i class="fa-solid fa-user"></i>
+                    <p class="cardHead">Total user</p>
+                    <p class="cardData">856</p>
+                </div>
+            </div>
+        </article>
+        <article id="users">
+            <table>
+            <h2>User Interaction</h2>
+            <thead>
+                <tr>
+                    <th>Month</th>
+                    <th>Number of User</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>January</td>
+                    <td>1000</td>
+                </tr>
+                <tr>
+                    <td>february</td>
+                    <td>1200</td>
+                </tr>
+                <tr>
+                    <td>March</td>
+                    <td>1500</td>
+                </tr>   
+                <tr>
+                    <td>April</td>
+                    <td>1250</td>
+                </tr>
+                <tr>
+                    <td>May</td>
+                    <td>1600</td>
+                </tr>
+            </tbody>
+            </table>
+            
+        </article>
+        <article id="schedule">
+            <div class="schedule-head">
+                <h3>Today's Schedule</h3>
+                <p>see all</p>
+            </div>
+            <div class="schedule-details">
+                <div>
+                    <p class="meets head">Meeting from supplier from pallavi Vats</p>
+                    <p class="meets Detail"> 14.00-15.00</p>
+                    <p class="meets details">at sunset road kuttabali</p>
+                </div>
+                <div>
+                    <p class="meets head">Meeting from supplier from harsh vardhan </p>
+                    <p class="meets Detail"> 14.00-15.00</p>
+                    <p class="meets details">at sunset road kuttabali</p>
+                </div>
+                <div>
+                    <p class="meets head">Meeting from supplier from poonam kumari</p>
+                    <p class="meets Detail"> 14.00-15.00</p>
+                    <p class="meets details">at sunset road kuttabali</p>
+                    
+                </div>
+                <div>
+                    <p class="meets head">Meeting from supplier from rajesh ranjan batss</p>
+                    <p class="meets Detail"> 14.00-15.00</p>
+                    <p class="meets details">at sunset road kuttabali</p>
+                </div>
+            </div>
+        </article>
+        
+        <article id="contact">
+            <h2>Contact Details</h2>
+            <div class="contact-inner">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3396.3060089673213!2d85.51101617511024!3d26.577566274413577!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39ecf134b49758c5%3A0x37ea05ce6a7dfad9!2sShanti%20nagar%20Sitamarhi%20Bihar!5e1!3m2!1sen!2sin!4v1797680655099!5m2!1sen!2sin"
+                width="100%"
+                height="100%"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-dowgrade"></iframe>
+                <div class="feedback-form">
+                    <h2>Feedback</h2>
+                    <form action="#" method="post">
+                        <input type="text" name="name" placeholder="Your name" required/><br/>
+                        <input type="email" name="email" placeholder="Your email" required /><br />
+                        <textarea name="message" placeholder="Your Feedback" required> </textarea><br />
+                        <input type="submit" value="Submit Feedback"/>
+                    </form>
+                </div>
+            </div>
+        </article>
+        <footer>
+            <div> 
+                <a href="#"> <i class="fa-brands fa-facebook-f"> </i></a>
+                <a href="#"> <i class="fa-brands fa-instagram"></i></a>
+                <a href="#"> <i class="fa-brands fa-twitter"></i></a>
+            </div>
+            <div>&copy; 2024 your company name. all rights reserved</div>
+        </footer>
+        </section>
+    </main>
+</body>
+</html>
